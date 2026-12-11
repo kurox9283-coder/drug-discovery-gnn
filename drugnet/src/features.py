@@ -1,4 +1,3 @@
-"""Molecular representations: ECFP fingerprints, molecular graphs, SMILES tokens."""
 from __future__ import annotations
 import re
 import numpy as np
@@ -10,7 +9,6 @@ from .config import N_BITS, RADIUS, MAX_SMILES_LEN
 
 _GEN = rdFingerprintGenerator.GetMorganGenerator(radius=RADIUS, fpSize=N_BITS)
 
-# ---- 1. fingerprints --------------------------------------------------------
 def ecfp(smiles) -> np.ndarray:
     return np.stack([_GEN.GetFingerprintAsNumPy(Chem.MolFromSmiles(s)) for s in smiles]).astype(np.uint8)
 
@@ -22,7 +20,6 @@ def tanimoto_matrix(A: np.ndarray, B: np.ndarray) -> np.ndarray:
     return inter / np.maximum(union, 1.0)
 
 
-# ---- 2. molecular graphs ----------------------------------------------------
 _ATOMS = [6, 7, 8, 9, 15, 16, 17, 35, 53]
 _HYB = [Chem.HybridizationType.SP, Chem.HybridizationType.SP2, Chem.HybridizationType.SP3]
 ATOM_DIM = 33
@@ -65,7 +62,6 @@ def collate_graphs(graphs, device):
             torch.cat(batch).to(device), len(graphs))
 
 
-# ---- 3. SMILES tokens -------------------------------------------------------
 _TOKEN_RE = re.compile(r"(\[[^\]]+]|Br?|Cl?|N|O|S|P|F|I|b|c|n|o|s|p|\(|\)|\.|=|#|-|\+|\\|/|:|~|@|\?|>|\*|\$|%[0-9]{2}|[0-9])")
 
 
