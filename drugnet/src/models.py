@@ -1,5 +1,3 @@
-"""Neural architectures from the project synopsis: DNN (fingerprints), GCN (graphs),
-GRU/RNN (SMILES). Plus the factory that pairs each model with its input representation."""
 from __future__ import annotations
 import numpy as np
 import torch
