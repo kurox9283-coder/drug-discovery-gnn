@@ -1,9 +1,9 @@
-torch>=2.2
+torch>=2.2,<3.0
 rdkit>=2024.3
-numpy
+numpy<2
 pandas
-scikit-learn
+scikit-learn==1.5.2
 scipy
 matplotlib
-joblib
-streamlit>=1.35
+joblib==1.4.2
+streamlit>=1.35,<2.0
