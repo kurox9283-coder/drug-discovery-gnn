@@ -1,0 +1,2 @@
+target,n_test,test_base_rate,rf_test_rmse,rf_test_spearman,std_vs_abs_error_spearman,errmodel_vs_abs_error_spearman,dist_vs_abs_error_spearman,gnn_test_rmse,gnn_std_vs_abs_error_spearman,auroc_pred,auroc_penalty,auroc_errmodel,auroc_clf,auroc_clf_penalty,auroc_similarity,auroc_gnn,auroc_gnn_penalty,auroc_gnn_errmodel,lam_penalty,lam_errmodel,lam_clf_penalty,lam_gnn_penalty,lam_gnn_errmodel
+EGFR,1123,0.473,1.427,0.063,-0.055,0.127,0.062,1.586,0.079,0.512,0.518,0.513,0.499,0.492,0.604,0.513,0.523,0.524,1.0,-2.0,-2.0,-2.0,-1.0

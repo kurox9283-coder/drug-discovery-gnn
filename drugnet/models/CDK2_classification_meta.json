@@ -1,0 +1,102 @@
+{
+ "dataset": "CDK2",
+ "task": "classification",
+ "tasks": [
+  "CDK2_active"
+ ],
+ "kind": "chembl",
+ "vocab": {
+  "<pad>": 0,
+  "<unk>": 1,
+  "#": 2,
+  "(": 3,
+  ")": 4,
+  "-": 5,
+  "/": 6,
+  "1": 7,
+  "2": 8,
+  "3": 9,
+  "4": 10,
+  "5": 11,
+  "6": 12,
+  "7": 13,
+  "=": 14,
+  "B": 15,
+  "Br": 16,
+  "C": 17,
+  "Cl": 18,
+  "F": 19,
+  "I": 20,
+  "N": 21,
+  "O": 22,
+  "P": 23,
+  "S": 24,
+  "[2H]": 25,
+  "[C@@H]": 26,
+  "[C@@]": 27,
+  "[C@H]": 28,
+  "[C@]": 29,
+  "[N+]": 30,
+  "[O-]": 31,
+  "[S+]": 32,
+  "[S@]": 33,
+  "[Si]": 34,
+  "[n+]": 35,
+  "[nH]": 36,
+  "\\": 37,
+  "c": 38,
+  "n": 39,
+  "o": 40,
+  "s": 41
+ },
+ "models": {
+  "rf": {
+   "file": "CDK2_classification_rf.joblib",
+   "scaffold_test": {
+    "roc_auc": 0.8046369737644905,
+    "pr_auc": 0.6251162321313308,
+    "accuracy": 0.7794117647058824,
+    "precision_top10pct": 0.7
+   },
+   "mu": 0.0,
+   "sd": 0.0
+  },
+  "dnn": {
+   "file": "CDK2_classification_dnn.pt",
+   "scaffold_test": {
+    "roc_auc": 0.7618059792556438,
+    "pr_auc": 0.5924362198573316,
+    "accuracy": 0.7352941176470589,
+    "precision_top10pct": 0.7
+   },
+   "mu": 0.0,
+   "sd": 0.0
+  },
+  "gcn": {
+   "file": "CDK2_classification_gcn.pt",
+   "scaffold_test": {
+    "roc_auc": 0.6791946308724833,
+    "pr_auc": 0.44860579589719257,
+    "accuracy": 0.6813725490196079,
+    "precision_top10pct": 0.55
+   },
+   "mu": 0.0,
+   "sd": 0.0
+  },
+  "rnn": {
+   "file": "CDK2_classification_rnn.pt",
+   "scaffold_test": {
+    "roc_auc": 0.7161683953630263,
+    "pr_auc": 0.47619706933677397,
+    "accuracy": 0.6764705882352942,
+    "precision_top10pct": 0.65
+   },
+   "mu": 0.0,
+   "sd": 0.0
+  }
+ },
+ "n_train": 1625,
+ "source_file": "CDK2_clean.csv",
+ "n_molecules": 2032,
+ "trained_utc": "2026-10-23 01:30"
+}

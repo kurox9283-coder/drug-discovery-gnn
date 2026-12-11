@@ -1,0 +1,2 @@
+target,n_test,test_base_rate,rf_test_rmse,rf_test_spearman,std_vs_abs_error_spearman,errmodel_vs_abs_error_spearman,dist_vs_abs_error_spearman,gnn_test_rmse,gnn_std_vs_abs_error_spearman,auroc_pred,auroc_penalty,auroc_errmodel,auroc_clf,auroc_clf_penalty,auroc_similarity,auroc_gnn,auroc_gnn_penalty,auroc_gnn_errmodel,lam_penalty,lam_errmodel,lam_clf_penalty,lam_gnn_penalty,lam_gnn_errmodel
+BRAF,485,0.47,1.35,0.12,0.281,-0.052,0.027,1.529,0.343,0.566,0.57,0.566,0.555,0.555,0.501,0.5,0.429,0.547,-0.5,0.0,0.0,4.0,1.0

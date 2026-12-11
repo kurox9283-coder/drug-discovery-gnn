@@ -1,0 +1,2 @@
+target,n_test,test_base_rate,rf_test_rmse,rf_test_spearman,std_vs_abs_error_spearman,errmodel_vs_abs_error_spearman,dist_vs_abs_error_spearman,gnn_test_rmse,gnn_std_vs_abs_error_spearman,auroc_pred,auroc_penalty,auroc_errmodel,auroc_clf,auroc_clf_penalty,auroc_similarity,auroc_gnn,auroc_gnn_penalty,auroc_gnn_errmodel,lam_penalty,lam_errmodel,lam_clf_penalty,lam_gnn_penalty,lam_gnn_errmodel
+JAK1,1357,0.394,0.925,0.444,0.156,0.091,-0.06,0.933,0.172,0.697,0.697,0.697,0.714,0.714,0.713,0.791,0.781,0.787,0.0,0.0,0.0,4.0,0.5

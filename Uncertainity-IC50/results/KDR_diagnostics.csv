@@ -1,0 +1,2 @@
+target,n_test,test_base_rate,rf_test_rmse,rf_test_spearman,std_vs_abs_error_spearman,errmodel_vs_abs_error_spearman,dist_vs_abs_error_spearman,gnn_test_rmse,gnn_std_vs_abs_error_spearman,auroc_pred,auroc_penalty,auroc_errmodel,auroc_clf,auroc_clf_penalty,auroc_similarity,auroc_gnn,auroc_gnn_penalty,auroc_gnn_errmodel,lam_penalty,lam_errmodel,lam_clf_penalty,lam_gnn_penalty,lam_gnn_errmodel
+KDR,2017,0.448,1.125,0.48,0.173,0.165,0.173,1.102,0.023,0.716,0.716,0.653,0.711,0.705,0.512,0.746,0.711,0.746,0.0,1.0,-2.0,2.0,0.0

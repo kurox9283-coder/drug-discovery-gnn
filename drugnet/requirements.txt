@@ -1,0 +1,9 @@
+torch>=2.2
+rdkit>=2024.3
+numpy
+pandas
+scikit-learn
+scipy
+matplotlib
+joblib
+streamlit>=1.35

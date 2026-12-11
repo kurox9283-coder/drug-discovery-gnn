@@ -1,0 +1,108 @@
+{
+ "dataset": "EGFR",
+ "task": "classification",
+ "tasks": [
+  "EGFR_active"
+ ],
+ "kind": "chembl",
+ "vocab": {
+  "<pad>": 0,
+  "<unk>": 1,
+  "#": 2,
+  "(": 3,
+  ")": 4,
+  "-": 5,
+  "/": 6,
+  "1": 7,
+  "2": 8,
+  "3": 9,
+  "4": 10,
+  "5": 11,
+  "6": 12,
+  "7": 13,
+  "8": 14,
+  "9": 15,
+  "=": 16,
+  "B": 17,
+  "Br": 18,
+  "C": 19,
+  "Cl": 20,
+  "F": 21,
+  "I": 22,
+  "N": 23,
+  "O": 24,
+  "P": 25,
+  "S": 26,
+  "[2H]": 27,
+  "[C@@H]": 28,
+  "[C@@]": 29,
+  "[C@H]": 30,
+  "[C@]": 31,
+  "[N+]": 32,
+  "[N-]": 33,
+  "[O-]": 34,
+  "[O]": 35,
+  "[S+]": 36,
+  "[SH]": 37,
+  "[Se]": 38,
+  "[Si]": 39,
+  "[n+]": 40,
+  "[nH]": 41,
+  "[o+]": 42,
+  "\\": 43,
+  "c": 44,
+  "n": 45,
+  "o": 46,
+  "s": 47
+ },
+ "models": {
+  "rf": {
+   "file": "EGFR_classification_rf.joblib",
+   "scaffold_test": {
+    "roc_auc": 0.8885018841510772,
+    "pr_auc": 0.8680982481660312,
+    "accuracy": 0.8047982551799345,
+    "precision_top10pct": 0.967032967032967
+   },
+   "mu": 0.0,
+   "sd": 0.0
+  },
+  "dnn": {
+   "file": "EGFR_classification_dnn.pt",
+   "scaffold_test": {
+    "roc_auc": 0.8717578698065988,
+    "pr_auc": 0.8462596847875764,
+    "accuracy": 0.8058887677208287,
+    "precision_top10pct": 0.945054945054945
+   },
+   "mu": 0.0,
+   "sd": 0.0
+  },
+  "gcn": {
+   "file": "EGFR_classification_gcn.pt",
+   "scaffold_test": {
+    "roc_auc": 0.850212386495479,
+    "pr_auc": 0.8212414094562543,
+    "accuracy": 0.7666303162486369,
+    "precision_top10pct": 0.945054945054945
+   },
+   "mu": 0.0,
+   "sd": 0.0
+  },
+  "rnn": {
+   "file": "EGFR_classification_rnn.pt",
+   "scaffold_test": {
+    "roc_auc": 0.8275450422375852,
+    "pr_auc": 0.8012727739570578,
+    "accuracy": 0.7448200654307524,
+    "precision_top10pct": 0.9120879120879121
+   },
+   "mu": 0.0,
+   "sd": 0.0
+  }
+ },
+ "n_train": 7326,
+ "source_file": "EGFR_clean.csv",
+ "n_molecules": 9158,
+ "trained_utc": "2026-10-23 01:47"
+}

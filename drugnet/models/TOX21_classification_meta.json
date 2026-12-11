@@ -1,0 +1,128 @@
+{
+ "dataset": "TOX21",
+ "task": "classification",
+ "tasks": [
+  "NR-AR",
+  "NR-AR-LBD",
+  "NR-AhR",
+  "NR-Aromatase",
+  "NR-ER",
+  "NR-ER-LBD",
+  "NR-PPAR-gamma",
+  "SR-ARE",
+  "SR-ATAD5",
+  "SR-HSE",
+  "SR-MMP",
+  "SR-p53"
+ ],
+ "kind": "tox21",
+ "vocab": {
+  "<pad>": 0,
+  "<unk>": 1,
+  "#": 2,
+  "(": 3,
+  ")": 4,
+  "-": 5,
+  ".": 6,
+  "/": 7,
+  "1": 8,
+  "2": 9,
+  "3": 10,
+  "4": 11,
+  "5": 12,
+  "=": 13,
+  "Br": 14,
+  "C": 15,
+  "Cl": 16,
+  "F": 17,
+  "I": 18,
+  "N": 19,
+  "O": 20,
+  "P": 21,
+  "S": 22,
+  "[As]": 23,
+  "[B-]": 24,
+  "[C@@H]": 25,
+  "[C@@]": 26,
+  "[C@H]": 27,
+  "[C@]": 28,
+  "[Ca+2]": 29,
+  "[Cr]": 30,
+  "[Cu]": 31,
+  "[H+]": 32,
+  "[Hg+2]": 33,
+  "[Hg]": 34,
+  "[I-]": 35,
+  "[K+]": 36,
+  "[Mg+2]": 37,
+  "[N+]": 38,
+  "[N-]": 39,
+  "[NH+]": 40,
+  "[O-]": 41,
+  "[P+]": 42,
+  "[S-]": 43,
+  "[Si]": 44,
+  "[Sn]": 45,
+  "[Zn+2]": 46,
+  "[Zr]": 47,
+  "[n+]": 48,
+  "[n-]": 49,
+  "[nH+]": 50,
+  "[nH]": 51,
+  "\\": 52,
+  "c": 53,
+  "n": 54,
+  "o": 55,
+  "s": 56
+ },
+ "models": {
+  "rf": {
+   "file": "TOX21_classification_rf.joblib",
+   "scaffold_test": {
+    "roc_auc": 0.7088164243032935,
+    "pr_auc": 0.4285478388002675,
+    "accuracy": 0.8828793882904502,
+    "precision_top10pct": 0.31666666666666665
+   },
+   "mu": 0.0,
+   "sd": 0.0
+  },
+  "dnn": {
+   "file": "TOX21_classification_dnn.pt",
+   "scaffold_test": {
+    "roc_auc": 0.7700041726256778,
+    "pr_auc": 0.39559046277911747,
+    "accuracy": 0.7671400399195231,
+    "precision_top10pct": 0.32499999999999996
+   },
+   "mu": 0.0,
+   "sd": 0.0
+  },
+  "gcn": {
+   "file": "TOX21_classification_gcn.pt",
+   "scaffold_test": {
+    "roc_auc": 0.7759510503780433,
+    "pr_auc": 0.5810456941463806,
+    "accuracy": 0.5505474449644792,
+    "precision_top10pct": 0.4833333333333333
+   },
+   "mu": 0.0,
+   "sd": 0.0
+  },
+  "rnn": {
+   "file": "TOX21_classification_rnn.pt",
+   "scaffold_test": {
+    "roc_auc": 0.7392341832096735,
+    "pr_auc": 0.5526479396252781,
+    "accuracy": 0.6518840313934358,
+    "precision_top10pct": 0.4416666666666666
+   },
+   "mu": 0.0,
+   "sd": 0.0
+  }
+ },
+ "n_train": 400,
+ "source_file": "tox21_sample500.csv",
+ "n_molecules": 500,
+ "trained_utc": "2026-10-23 01:48"
+}
